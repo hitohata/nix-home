@@ -3,7 +3,11 @@
 {
   # NordVPN is not available in the stable NixOS input yet.
   imports = [
-    "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/nordvpn.nix"
+    ({ config, lib, pkgs, ... }@args:
+      # The stable manual has no redirect entry for the unstable module's docs.
+      builtins.removeAttrs
+        (import "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/nordvpn.nix" args)
+        [ "meta" ])
   ];
 
   services.nordvpn = {
