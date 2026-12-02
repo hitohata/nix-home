@@ -19,6 +19,8 @@
   # 6.12 LTS kernel rather than tracking the newest kernel API.
   boot.kernelPackages = pkgs.linuxPackages_6_12;
 
+  boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
+
   networking.hostName = "x1"; # Define your hostname.
 
   # Enable Docker Engine for local development containers.
