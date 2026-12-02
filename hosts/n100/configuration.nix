@@ -44,12 +44,6 @@
   # Select internationalisation properties.
   i18n.defaultLocale = "en_CA.UTF-8";
 
-  # Configure keymap in X11
-  services.xserver.xkb = {
-    layout = "us";
-    variant = "";
-  };
-
   services.openssh = {
     enable = true;
     settings = {
@@ -82,10 +76,6 @@
     git
     nix
   ];
-
-  environment.pathsToLink = [ "/share/applications" "/share/xdg-desktop-portal" ];
-
-  programs.hyprland.enable = true;
 
   system.stateVersion = "26.05"; # Did you read the comment?
 

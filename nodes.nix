@@ -58,9 +58,6 @@ in
     homeDir =  "/home/hoge";
     isNixos = true;
     extraModules = [
-      ./desktops/hyprland/default.nix
-      ./desktops/gnome/home.nix
-      ./modules/browsers/default.nix
       ./services/k3s/k3s_home.nix
       ./modules/specific/ai_tool/codex.nix
     ];
