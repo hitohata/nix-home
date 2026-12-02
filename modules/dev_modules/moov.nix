@@ -3,11 +3,11 @@
   home.packages = [
     (pkgs.writeShellScriptBin "moov-admin" ''
       case "$PWD" in
-        /home/hoge/Projects/work/moov/moov-admin-ui|/home/hoge/Projects/work/moov/moov-admin-ui-alt)
+        /home/hoge/Projects/work/moov/moov-admin-ui|/home/hoge/Projects/work/moov/moov-admin-ui-alt|/home/hoge/Projects/work/moov/review/moov-admin-ui)
           projectDir="$PWD"
           ;;
         *)
-          echo "Run moov-admin from /home/hoge/Projects/work/moov/moov-admin-ui or /home/hoge/Projects/work/moov/moov-admin-ui-alt" >&2
+          echo "Run moov-admin from /home/hoge/Projects/work/moov/moov-admin-ui, /home/hoge/Projects/work/moov/moov-admin-ui-alt or /home/hoge/Projects/work/moov/review/moov-admin-ui" >&2
           exit 2
           ;;
       esac
@@ -25,11 +25,11 @@
     '')
     (pkgs.writeShellScriptBin "moov-back" ''
       case "$PWD" in
-        /home/hoge/Projects/work/moov/moov-backend|/home/hoge/Projects/work/moov/moov-backend-alt)
+        /home/hoge/Projects/work/moov/moov-backend|/home/hoge/Projects/work/moov/moov-backend-alt|/home/hoge/Projects/work/moov/review/moov-backend)
           projectDir="$PWD"
           ;;
         *)
-          echo "Run moov-back from /home/hoge/Projects/work/moov/moov-backend or /home/hoge/Projects/work/moov/moov-backend-alt" >&2
+          echo "Run moov-back from /home/hoge/Projects/work/moov/moov-backend, /home/hoge/Projects/work/moov/moov-backend-alt or /home/hoge/Projects/work/moov/review/moov-backend" >&2
           exit 2
           ;;
       esac
