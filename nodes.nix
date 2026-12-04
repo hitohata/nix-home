@@ -75,6 +75,7 @@ in
       ./modules/browsers/default.nix
       ./modules/dev_modules/default.nix
       ./modules/others/gui/camera.nix
+      ./modules/others/gui/libreoffice.nix
       ./modules/specific/ai_tool/claude.nix
       ./modules/specific/ai_tool/codex.nix
       ./desktop_modules/nextcloud.nix
