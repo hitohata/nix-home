@@ -62,6 +62,7 @@
       # NixOS configuration 
       mkNixosConfig = system: hostname: username: configName: isNixOS: enableTerminal: extraModules:
         nixpkgs.lib.nixosSystem {
+          specialArgs = { inherit inputs; };
           modules = [
             { nixpkgs.hostPlatform = system; }
             ./hosts/${hostname}/configuration.nix

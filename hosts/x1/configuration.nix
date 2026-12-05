@@ -10,6 +10,7 @@
       ../../desktops/gnome
       ../../desktops/kde
       ../../desktops/hyprland/system.nix
+      ../shared/nordvpn.nix
     ];
 
   # Bootloader.
