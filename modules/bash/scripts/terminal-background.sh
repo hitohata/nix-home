@@ -41,4 +41,7 @@ _start_terminal_background_loop() {
   disown
 }
 
-_start_terminal_background_loop
+# Shell environment probes must not leave a background job holding their pipes.
+if [[ -t 0 && -t 2 ]]; then
+  _start_terminal_background_loop
+fi
