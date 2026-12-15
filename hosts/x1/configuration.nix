@@ -84,6 +84,9 @@
     ../../desktops/hyprland/default.nix
   ];
 
+  # Use the NixOS portal definitions for all installed desktop sessions.
+  home-manager.users.hoge.wayland.windowManager.hyprland.portalPackage = null;
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.hoge = {
     isNormalUser = true;
