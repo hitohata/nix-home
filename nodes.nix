@@ -78,6 +78,7 @@ in
       ./modules/others/gui/libreoffice.nix
       ./modules/specific/ai_tool/claude.nix
       ./modules/specific/ai_tool/codex.nix
+      ./modules/terminal/rex.nix
       ./desktop_modules/nextcloud.nix
     ];
   };
