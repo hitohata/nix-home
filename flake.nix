@@ -27,6 +27,8 @@
     codex-cli = {
       url = "github:sadjow/codex-cli-nix";
     };
+
+    rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
   };
 
   outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ghostty, codex-cli, claude-code, ... }@inputs:
