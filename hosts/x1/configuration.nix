@@ -22,6 +22,13 @@
 
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 
+  swapDevices = [
+    {
+      device = "/swapfile";
+      size = 32 * 1024; # MiB
+    }
+  ];
+
   networking.hostName = "x1"; # Define your hostname.
 
   # Enable Docker Engine for local development containers.
