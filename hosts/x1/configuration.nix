@@ -13,6 +13,9 @@
       ../shared/nordvpn.nix
     ];
 
+  # The system IBus wrapper fixes IBUS_COMPONENT_PATH at build time.
+  i18n.inputMethod.ibus.engines = [ (import ./meltype.nix { inherit pkgs; }) ];
+
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;

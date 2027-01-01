@@ -1,7 +1,12 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 {
   dconf.settings = {
+    "org/gnome/desktop/input-sources".sources = map lib.hm.gvariant.mkTuple [
+      [ "xkb" "us" ]
+      [ "ibus" "mozc-on" ]
+      [ "ibus" "meltype" ]
+    ];
     "org/gnome/desktop/wm/keybindings" = {
       switch-windows = [ "<Alt>Tab" ];
       switch-windows-backward = [ "<Shift><Alt>Tab" ];
