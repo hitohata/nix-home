@@ -2,6 +2,17 @@
 
 Personal Nix flake for NixOS hosts and portable Home Manager environments.
 
+## Interactive shell
+
+After switching and logging back in on x1 or centre, new login sessions
+(including SSH) and Zellij panes use fish. Run `bash` for a Bash session
+and `exit` to return. For example, use `set -gx NAME value` in fish.
+Existing Bash history and local Bash settings are left in place.
+
+Use `~/.config/fish/local.fish` for local interactive settings. If the local
+Codex account launcher is installed, `codex` uses it automatically.
+See [AGENTS.md](AGENTS.md) for script compatibility and validation.
+
 ## Apply a configuration
 
 Run all commands from the repository root. `TARGET` is a key from

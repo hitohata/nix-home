@@ -67,6 +67,10 @@
           specialArgs = { inherit inputs; };
           modules = [
             { nixpkgs.hostPlatform = system; }
+            ({ pkgs, lib, ... }: lib.mkIf enableTerminal {
+              programs.fish.enable = true;
+              users.users.${username}.shell = pkgs.fish;
+            })
             ./hosts/${hostname}/configuration.nix
             inputs.sops-nix.nixosModules.sops
             home-manager.nixosModules.home-manager {
