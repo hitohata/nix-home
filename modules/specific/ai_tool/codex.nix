@@ -25,6 +25,7 @@ in {
       nativeBuildInputs = [ pkgs.makeWrapper ];
       postBuild = ''
         wrapProgram $out/bin/codex \
+          --suffix PATH : ${lib.makeBinPath [ pkgs.nodejs ]} \
           --add-flags ${lib.escapeShellArg (lib.escapeShellArgs statusLineFlags)}
       '';
     })
