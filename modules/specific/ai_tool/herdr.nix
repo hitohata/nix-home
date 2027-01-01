@@ -42,5 +42,5 @@ let
     meta.platforms = [ "x86_64-linux" ];
   };
 in {
-  home.packages = [ herdr ];
+  home.packages = [ herdr (pkgs.callPackage ./herdr-launcher.nix { inherit herdr; }) ];
 }
